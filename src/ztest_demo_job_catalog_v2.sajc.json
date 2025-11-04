@@ -1,0 +1,54 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Test Job Catalog V2",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "className": "ZCL_BS_DEMO_JOB_EXECUTE_V2"
+  },
+  "parameters": [
+    {
+      "name": "MD_EDATE",
+      "title": "End Date"
+    },
+    {
+      "name": "MD_ETIME",
+      "title": "End Time"
+    },
+    {
+      "name": "MD_RADIO_DE",
+      "title": "Dutch",
+      "screenElement": "radioButton",
+      "radioButtonGroup": "LANG"
+    },
+    {
+      "name": "MD_RADIO_EN",
+      "title": "English",
+      "screenElement": "radioButton",
+      "radioButtonGroup": "LANG"
+    },
+    {
+      "name": "MD_RADIO_FR",
+      "title": "French",
+      "screenElement": "radioButton",
+      "radioButtonGroup": "LANG"
+    },
+    {
+      "name": "MD_TEST",
+      "title": "Test Text"
+    },
+    {
+      "name": "MD_USER",
+      "title": "User Name"
+    },
+    {
+      "name": "MD_COUNTRY",
+      "title": "Country",
+      "screenElement": "listBox",
+      "valueHelp": "ZI_COUNTRY_VH",
+      "valueHelpType": "cdsView"
+    }
+  ]
+}

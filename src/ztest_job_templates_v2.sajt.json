@@ -1,0 +1,47 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Job Template Test V2",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "catalogName": "ZTEST_DEMO_JOB_CATALOG_V2"
+  },
+  "parameters": {
+    "singleValueParameters": [
+      {
+        "name": "MD_COUNTRY",
+        "value": "INDIA BHARAT"
+      },
+      {
+        "name": "MD_EDATE",
+        "value": ""
+      },
+      {
+        "name": "MD_ETIME",
+        "value": ""
+      },
+      {
+        "name": "MD_RADIO_DE",
+        "value": ""
+      },
+      {
+        "name": "MD_RADIO_EN",
+        "value": ""
+      },
+      {
+        "name": "MD_RADIO_FR",
+        "value": "X"
+      },
+      {
+        "name": "MD_TEST",
+        "value": "test value"
+      },
+      {
+        "name": "MD_USER",
+        "value": "CB9980000012"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Job Template for Background Test",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "catalogName": "ZBS_DEMO_JOB_ADT_CATALOG"
+  },
+  "parameters": {
+    "singleValueParameters": [
+      {
+        "name": "R_TEXT",
+        "value": "This is Test Using Postman"
+      },
+      {
+        "name": "TEST",
+        "value": "X"
+      },
+      {
+        "name": "TEXT",
+        "value": "X"
+      }
+    ]
+  }
+}
